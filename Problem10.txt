@@ -1,0 +1,15 @@
+class Course {
+    String name;
+    static String platform="Udemy";
+    Course(String n){name=n;}
+    void info(){System.out.println(name);}
+}
+
+class OnlineCourse extends Course {
+    OnlineCourse(String n){super(n);}
+    void info(){System.out.println(name+" "+Course.platform);}
+}
+
+class Main{public static void main(String[] a){
+Course c=new OnlineCourse("Java");
+c.info();}}
